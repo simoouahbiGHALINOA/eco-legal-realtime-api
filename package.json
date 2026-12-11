@@ -26,7 +26,7 @@
     "@eco/browser-preferences": "https://codeload.github.com/simoouahbiGHALINOA/eco-browser-preferences/tar.gz/c0700fd06a691a19b41e9d3a736fe3289a29f1e1",
     "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.18.0",
-    "lucide-react": "^0.460.0",
+    "lucide-react": "^1.89.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "three": "0.182.0"
