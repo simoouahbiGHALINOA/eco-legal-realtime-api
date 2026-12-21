@@ -41,3 +41,16 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+model EcosysLegalRealtimeApiRealtimeEvent {
+  id                 String   @id @default(cuid())
+  ecosystemProjectId String
+  channelKey          String
+  eventType           String
+  payload             Json
+  publishedAt         DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, channelKey, publishedAt])
+  @@map("eco_legal_realtime_api_realtimeevents")
+}
