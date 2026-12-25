@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@eco/browser-preferences": "https://codeload.github.com/simoouahbiGHALINOA/eco-browser-preferences/tar.gz/c0700fd06a691a19b41e9d3a736fe3289a29f1e1",
-    "@react-three/drei": "^9.122.0",
+    "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^8.18.0",
     "lucide-react": "^1.89.0",
     "react": "18.3.1",
